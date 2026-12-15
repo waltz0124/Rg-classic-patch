@@ -1,9 +1,9 @@
 {
-  "version": "1.0.20",
+  "version": "1.0.21",
   "required": true,
-  "url": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-launcher-1.0.20-20261214091139-b30b04696fc14699965a24df02b7ada3-part001/payload-10a3571b6250d650bd2d7eca7b4e34ebd72b5de2f525c3200693771ce444f21f.bin",
-  "size": 54910154,
-  "sha256": "10a3571b6250d650bd2d7eca7b4e34ebd72b5de2f525c3200693771ce444f21f",
-  "updaterUrl": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-launcher-1.0.20-20261214091139-b30b04696fc14699965a24df02b7ada3-part001/payload-d7014ab3fa2cf02296f58ecf9d96cffa50a1d1a05ea0fe4a3f5ad26954ebc3b9.bin",
+  "url": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-launcher-1.0.21-20261215115657-977014424cab45ad8fa4c0a11f20fbf0-part001/payload-96f0adf2348fea5c3f9aa92f6ad0ae168353079cfd0c47ba9d8e9a0c8e997a6e.bin",
+  "size": 54929610,
+  "sha256": "96f0adf2348fea5c3f9aa92f6ad0ae168353079cfd0c47ba9d8e9a0c8e997a6e",
+  "updaterUrl": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-launcher-1.0.21-20261215115657-977014424cab45ad8fa4c0a11f20fbf0-part001/payload-d7014ab3fa2cf02296f58ecf9d96cffa50a1d1a05ea0fe4a3f5ad26954ebc3b9.bin",
   "updaterSha256": "d7014ab3fa2cf02296f58ecf9d96cffa50a1d1a05ea0fe4a3f5ad26954ebc3b9"
 }
