@@ -1,6 +1,6 @@
 {
   "version": "1.0.21",
-  "required": true,
+  "required": false,
   "url": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-launcher-1.0.21-20261215115657-977014424cab45ad8fa4c0a11f20fbf0-part001/payload-96f0adf2348fea5c3f9aa92f6ad0ae168353079cfd0c47ba9d8e9a0c8e997a6e.bin",
   "size": 54929610,
   "sha256": "96f0adf2348fea5c3f9aa92f6ad0ae168353079cfd0c47ba9d8e9a0c8e997a6e",
