@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.26.10",
-  "manifest": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-patch-2026.12.26.10-20261226113152-3920413180ae42c2bb962d35d66569f2/manifest.json",
-  "manifestSha256": "cf91e6e4aee4ab3290ba064ad7071a2e3dc27439a770e95cffd9a311b68ee985",
-  "integrity": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-patch-2026.12.26.10-20261226113152-3920413180ae42c2bb962d35d66569f2/integrity.json",
-  "integritySha256": "e23c25bf24339846e41ae414ce26d942520ac5558988f3c6d612f0f58f2586b2",
-  "requiredLauncherVersion": "1.0.21",
+  "version": "2026.12.27.1",
+  "manifest": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-patch-2026.12.27.1-20261227014831-abdb9264f67e462e8053cf83a6c6ecdb/manifest.json",
+  "manifestSha256": "4fbeda2871a8f38d6a72d7bc3151a2c83477fe8aeb84b7fd0b0ca8799477f967",
+  "integrity": "https://github.com/waltz0124/Rg-classic-patch/releases/download/classic-patch-2026.12.27.1-20261227014831-abdb9264f67e462e8053cf83a6c6ecdb/integrity.json",
+  "integritySha256": "1bc881d68a923e65dac54435c1ffec7dba4355f4559e1f05a5c1b19ce69634c3",
+  "requiredLauncherVersion": "1.0.13",
   "noticeTitle": "Rg\uC5D0 \uC624\uC2E0 \uAC83\uC744 \uD658\uC601\uD569\uB2C8\uB2E4.",
   "notice": "\uB7F0\uCC98\uC5D0\uC11C \uCD5C\uC2E0 \uD074\uB77C\uC774\uC5B8\uD2B8 \uD328\uCE58\uC640 \uB7F0\uCC98 \uC5C5\uB370\uC774\uD2B8\uB97C \uC790\uB3D9\uC73C\uB85C \uBC1B\uC2B5\uB2C8\uB2E4.",
   "noticePublishedAt": "2026-10-22T23:23:29.3369413\u002B00:00"
